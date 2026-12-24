@@ -1,0 +1,17 @@
+services:
+  ha-imperihome:
+    build: .
+    container_name: ha-imperihome
+    restart: unless-stopped
+    ports:
+      - "3002:3002"
+    environment:
+      HA_URL: ${HA_URL:?Set HA_URL}
+      HA_TOKEN: ${HA_TOKEN:?Set HA_TOKEN}
+      AUTH_USER: ${AUTH_USER:-}
+      AUTH_PASS: ${AUTH_PASS:-}
+      AUTH_DISABLED: ${AUTH_DISABLED:-false}
+      EXPOSE: ${EXPOSE:-label}
+      LABEL: ${LABEL:-imperihome}
+      HIDE_LABEL: ${HIDE_LABEL:-imperihome_hidden}
+      UI_LANG: ${UI_LANG:-en}

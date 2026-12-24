@@ -1,6 +1,6 @@
 services:
   ha-imperihome:
-    build: .
+    image: ghcr.io/bubi26/ha-imperihome:1.1.0
     container_name: ha-imperihome
     restart: unless-stopped
     ports:

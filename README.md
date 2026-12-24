@@ -11,7 +11,7 @@ Unofficial project, not affiliated with the authors of ImperiHome or Home Assist
 
 1. Create a long-lived access token in Home Assistant: profile → Security.
 2. Copy `.env.example` to `.env` and fill in `HA_URL`, `HA_TOKEN` and `AUTH_PASS`.
-3. Run `docker compose up -d --build`.
+3. Run `docker compose up -d`. The image `ghcr.io/bubi26/ha-imperihome:1.1.0` is built for amd64 and arm64.
 4. Create a label named `imperihome` in Home Assistant and put it on whatever ImperiHome should show.
 5. Open `http://DOCKER_IP:3002/`. It shows the connection state and the list of devices.
 6. In ImperiHome, add an *ImperiHome Standard System* with the same address, user name and password.

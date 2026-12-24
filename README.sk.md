@@ -12,7 +12,7 @@ Neoficiálny projekt, nesúvisí s autormi ImperiHome ani Home Assistanta.
 1. V Home Assistante vytvor dlhodobý prístupový token: profil → Zabezpečenie.
 2. Skopíruj `.env.example` ako `.env` a vyplň `HA_URL`, `HA_TOKEN` a `AUTH_PASS`.
    Pre slovenčinu nastav `UI_LANG=sk`.
-3. Spusti `docker compose up -d --build`.
+3. Spusti `docker compose up -d`. Obraz `ghcr.io/bubi26/ha-imperihome:1.1.0` je pre amd64 aj arm64.
 4. V Home Assistante vytvor štítok `imperihome` a daj ho tomu, čo chceš vidieť v ImperiHome.
 5. Otvor `http://IP_DOCKERA:3002/`. Uvidíš stav spojenia a zoznam zariadení.
 6. V ImperiHome pridaj *ImperiHome Standard System* s tou istou adresou, menom a heslom.
